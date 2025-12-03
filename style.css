@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background: #08338f;
+  }
+  
+  h1 { text-align: center; }
+  
+  
+  form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 40px;
+    background-color: rgb(69, 69, 238);
+  }
+  
+  input {
+    padding: 8px;
+    width: 200px;
+    background-color: yellow;
+  }
+  
+  button {
+    padding: 8px 12px;
+    cursor: pointer;
+    background-color: yellow;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    width: 260px;
+    margin: 0 auto;
+    background-color: yellow;
+  }
+  
+  li {
+    background: rgb(255, 224, 50);
+    padding: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 4px;
+  }
+  
